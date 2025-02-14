@@ -1,0 +1,23 @@
+# VBA-TC Modules
+
+ThermoCalc-Excel mirrors ThermoCalc's macro approach by using Modules to advance through a project. 
+
+## SCHEIL Module 
+| ThermoCalc Commands| VBA |
+|:-------------------|:---:|
+| CALCULATE_FROM_START_TEMPERATURE|
+|EVALUATE_SEGREGATION_PROFILE|EvaluateSP|
+|GLOBAL_MINIMIZATION|GlobMin|
+|LIQUID_PHASE_NAME|
+|SAVE_FILE_NAME|
+|SET_NUMERICAL_LIMITS|
+|SKIP_STEP_CALCULATION|
+|SOLUTE_TRAPPING|
+|START_WIZARD|
+|TEMPERATURE_STEP|TempStep|
+|TERMINATION_CRITERIA|
+|TEST_INTERVAL_FOR_GLOBAL|
+|USE_BACK_DIFUSSION|
+
+
+
